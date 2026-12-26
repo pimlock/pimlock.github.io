@@ -1,0 +1,168 @@
+{
+  "addons": {
+    "context-tree@pimlock.github.io": {
+      "updates": [
+        {
+          "version": "0.31.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.31.0/context_tree-0.31.0.xpi",
+          "update_hash": "sha256:2e9a3c011ed77e1c2701a23bb020d0be1898e3d126cdbc8477711f4b45133f46"
+        },
+        {
+          "version": "0.30.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.30.0/context_tree-0.30.0.xpi",
+          "update_hash": "sha256:222477ddc69a517af4a365fdadd4914a8071cf636c47b5071d86019c2c52dd69"
+        },
+        {
+          "version": "0.29.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.29.0/context_tree-0.29.0.xpi",
+          "update_hash": "sha256:faa0be8fd7475b5a2506d5abd42ecac32dbdf3c79977f97922e7787b0c6d6158"
+        },
+        {
+          "version": "0.28.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.28.0/context_tree-0.28.0.xpi",
+          "update_hash": "sha256:d4c3549afc0016639c82977fe8d101286ac49af86921a624a2a900059afe642d"
+        },
+        {
+          "version": "0.27.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.27.0/context_tree-0.27.0.xpi",
+          "update_hash": "sha256:4402a2afe75b430375b61a4ae0f89c50144329826c7882369774efa14f59984d"
+        },
+        {
+          "version": "0.26.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.26.0/context_tree-0.26.0.xpi",
+          "update_hash": "sha256:47d004729c693adc55aa8fbdf06c0cb1be23d5642d1171b740e529885ee43d31"
+        },
+        {
+          "version": "0.25.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.25.0/context_tree-0.25.0.xpi",
+          "update_hash": "sha256:4a6d393ca47d86df02c15f3a7c26fe687f43f6e71b6c53264534df9f6211a7f7"
+        },
+        {
+          "version": "0.24.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.24.0/context_tree-0.24.0.xpi",
+          "update_hash": "sha256:418c471f6baee41c04f03766daefc627f9d02ca45044d468b8a1b3842eb74a74"
+        },
+        {
+          "version": "0.23.1",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.23.1/context_tree-0.23.1.xpi",
+          "update_hash": "sha256:3b25b680d11a8db0f77fe9c9ab13fd4bc870d2ae95779be8ae682e1a6bf297d2"
+        },
+        {
+          "version": "0.23.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.23.0/context_tree-0.23.0.xpi",
+          "update_hash": "sha256:3b431c1f90e74f0378200f96e7064856835ee37843d7740dff251f6caa6610a8"
+        },
+        {
+          "version": "0.22.1",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.22.1/context_tree-0.22.1.xpi",
+          "update_hash": "sha256:c35e41e3393607a605f21ea8f8b59db6ff23b77f585481285cea4c827641ef5a"
+        },
+        {
+          "version": "0.22.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.22.0/context_tree-0.22.0.xpi",
+          "update_hash": "sha256:f8dd5ec605073f6c7607692a5047eef7d1fb6c74d91246d417c99f50e6885419"
+        },
+        {
+          "version": "0.21.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.21.0/context_tree-0.21.0.xpi",
+          "update_hash": "sha256:246084210478db894dc8f48aac35809215987917f7253514d1f357eca7425a69"
+        },
+        {
+          "version": "0.20.1",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.20.1/context_tree-0.20.1.xpi",
+          "update_hash": "sha256:6919136eaa919cba85d3564cdb7dcfe65c9fb389db9698e96a125e6d0a1ee7f5"
+        },
+        {
+          "version": "0.20.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.20.0/context_tree-0.20.0.xpi",
+          "update_hash": "sha256:7d988fa24ce40bb19738afe156dbb4a1a78f4093fd001a529ac5c6c168078ebd"
+        },
+        {
+          "version": "0.19.2",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.19.2/context_tree-0.19.2.xpi",
+          "update_hash": "sha256:8d6e660d2a7a081dff32e02ea18a692e9ed4c52d1d2217ff239bb69536195473"
+        },
+        {
+          "version": "0.19.1",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.19.1/context_tree-0.19.1.xpi",
+          "update_hash": "sha256:25bb474a98dcf6972de0edcf28568eea81ccedf290e5afb2c3882a4081a2fd3e"
+        },
+        {
+          "version": "0.19.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.19.0/context_tree-0.19.0.xpi",
+          "update_hash": "sha256:abfac305ec90f70334097ed898a3e216f67eda62cf62bcca9326436e648a4d1f"
+        },
+        {
+          "version": "0.18.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.18.0/context_tree-0.18.0.xpi",
+          "update_hash": "sha256:2f148907a7bbfa8760cefca4e2ee46e82fd60faf513c121a96a530fefd12dc53"
+        },
+        {
+          "version": "0.17.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.17.0/context_tree-0.17.0.xpi",
+          "update_hash": "sha256:f67e198dd74f3834825dcae774359466862bc90e706cb5bc17490add870fc166"
+        },
+        {
+          "version": "0.16.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.16.0/context_tree-0.16.0.xpi",
+          "update_hash": "sha256:ea7ed4addda7e363fb55361ceffdd7eab265bbd20fece5fcaa8b932a77db1af3"
+        },
+        {
+          "version": "0.15.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.15.0/context_tree-0.15.0.xpi",
+          "update_hash": "sha256:3d1acb04043aa15666697185f5725d7ec2ec7e1bd05a2d7e7135cac023ed77a5"
+        },
+        {
+          "version": "0.14.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.14.0/context_tree-0.14.0.xpi",
+          "update_hash": "sha256:d4ec2521911ffb05a25bb9937080fda4dfe50d1ada0866713a2ba6a15966885f"
+        },
+        {
+          "version": "0.13.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.13.0/context_tree-0.13.0.xpi",
+          "update_hash": "sha256:4fc21458b14e866bbc5a9ce119d070b22042d56abf19ad7663b5ae7ac6080bfc"
+        },
+        {
+          "version": "0.11.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.11.0/context_tree-0.11.0.xpi",
+          "update_hash": "sha256:567be109b18f8d654e0e7201699789bf70ceef161d6c6a297e3dc877f55fc132"
+        },
+        {
+          "version": "0.12.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.12.0/context_tree-0.12.0.xpi",
+          "update_hash": "sha256:629fcfe993c4a9fe5c801624b4a9ab7b3b6493c402ff0c6fdb25d2de4ae5cd14"
+        },
+        {
+          "version": "0.10.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.10.0/context_tree-0.10.0.xpi",
+          "update_hash": "sha256:07dbf67b6a03de430b0f5a5eeafabbd7ddb48bcefcf65902ea36277516e938d0"
+        },
+        {
+          "version": "0.9.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.9.0/context_tree-0.9.0.xpi",
+          "update_hash": "sha256:2ebd030ee8faae6da11627b154921ed3bfc2d04a0d8699003a01618ce7190800"
+        },
+        {
+          "version": "0.8.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.8.0/context_tree-0.8.0.xpi",
+          "update_hash": "sha256:59f7df2f298566c91b374b244260262d0a8393c2d5b83230055ed4644a4f665d"
+        },
+        {
+          "version": "0.7.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.7.0/context_tree-0.7.0.xpi",
+          "update_hash": "sha256:1ca8c85e2ad166ee3bd9d7862c9c04b211585aa6ba810c9a4d6ca87dc12707dd"
+        },
+        {
+          "version": "0.6.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.6.0/context_tree-0.6.0.xpi",
+          "update_hash": "sha256:ed0e199dca0156328ea67a81f0f46b8273636abdf1dbecb1dcfa877eea95df28"
+        },
+        {
+          "version": "0.4.0",
+          "update_link": "https://github.com/pimlock/context-tree/releases/download/v0.4.0/context_tree-0.4.0.xpi",
+          "update_hash": "sha256:f0ca0f799f101c199b402a35d9ff331220ad8c74687de94704c9d323ba830066"
+        }
+      ]
+    }
+  }
+}

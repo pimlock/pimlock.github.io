@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Page not found</title>
+<script>
+const old = "/firefox-context-tree/";
+if (location.pathname.startsWith(old))
+  location.replace("https://pimlock.github.io/context-tree/" + location.pathname.slice(old.length) + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>There is no page here. Context Tree is at <a href="https://pimlock.github.io/context-tree/">https://pimlock.github.io/context-tree/</a>.</p>
+</body>
+</html>
